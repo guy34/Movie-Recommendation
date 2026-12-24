@@ -1,0 +1,7 @@
+env13/
+.streamlit/secrets.toml
+Datasets/
+similarity.pkl
+__pycache__/
+.ipynb_checkpoints/
+.idea/
