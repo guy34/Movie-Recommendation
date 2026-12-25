@@ -128,7 +128,7 @@ option = st.selectbox(
     format_func=lambda i: movies.at[i, 'label']
 )
 
-if st.button("✨ Recommend Movies", use_container_width=True):
+if st.button("✨ Recommend Movies", width="stretch"):
 
     names, details = recommend(option)
 
@@ -150,7 +150,7 @@ if st.button("✨ Recommend Movies", use_container_width=True):
                 if movie and movie["poster"]:
                     st.image(
                         movie["poster"],
-                        use_container_width=True
+                        width="stretch"
                     )
                 else:
                     st.info("Poster unavailable")
