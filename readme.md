@@ -1,7 +1,9 @@
 # CineMatch 🎬
  
 A content-based movie recommender built with Python, scikit-learn and Streamlit on the TMDB 5000 dataset. Pick a movie and get five similar ones, with posters and ratings from the TMDB API.
- 
+
+<img width="959" height="470" alt="image" src="https://github.com/user-attachments/assets/de380dc8-d59b-4588-aee8-ec5e74949978" />
+
 ## How it works
  
 1. Each movie is described by its overview, genres, keywords, top 5 cast members and director.
